@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Ahad | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">4H4D</a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li>
+                        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                            <i class="fa-solid fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+                <div class="burger">
+                    <i class="fa-solid fa-bars" style="font-size: 1.5rem;"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="grid-2">
+                <div class="hero-text reveal">
+                    <div class="hero-badge"><i class="fa-solid fa-circle-check" style="margin-right: 8px;"></i>
+                        Available for Projects</div>
+                    <h1 class="display-text">Building the <br><span class="text-gradient">Digital Future</span></h1>
+                    <p class="lead">I am Abdul Ahad. A CISCO certified Network Engineer & Flutter Architect crafting
+                        stunning digital experiences for mobile, web, and desktop.</p>
+                    <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+                        <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-img-container reveal">
+                    <img src="assets/images/hero-person-pro.png" alt="Abdul Ahad" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding reveal" id="about">
+        <div class="container">
+            <div class="grid-2">
+                <div class="about-img-wrapper">
+                    <img src="assets/images/about-person.png"
+                        style="border-radius: 24px; box-shadow: var(--shadow-soft);" alt="Abdul Ahad Profile"
+                        loading="lazy">
+                </div>
+                <div class="about-content">
+                    <h4 class="text-gradient" style="font-weight: 700; margin-bottom: 16px;">ABOUT ME</h4>
+                    <h2 style="font-size: 3rem; margin-bottom: 24px;">Bridging Networks & Software</h2>
+                    <p class="lead" style="margin-bottom: 24px;">My name is Abdul Ahad. I bring a unique
+                        dual-perspective to technology, combining 3+ years of deep networking expertise with modern
+                        cross-platform software development.</p>
+                    <p style="color: var(--text-muted); margin-bottom: 32px;">Whether optimizing a Windows environment
+                        or building a seamless rental management app, I focus on performance, security, and user
+                        experience.</p>
+
+                    <div class="grid-2" style="gap: 24px;">
+                        <div class="glass-card" style="padding: 24px;">
+                            <span
+                                style="font-size: 2.5rem; font-weight: 800; color: var(--brand-primary); display: block;">3+</span>
+                            <span style="font-size: 0.9rem; font-weight: 600; color: var(--text-main);">Years
+                                Experience</span>
+                        </div>
+                        <div class="glass-card" style="padding: 24px;">
+                            <span
+                                style="font-size: 2.5rem; font-weight: 800; color: var(--brand-primary); display: block;">4+</span>
+                            <span style="font-size: 0.9rem; font-weight: 600; color: var(--text-main);">Major
+                                Projects</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding reveal" id="services">
+        <div class="container">
+            <div style="margin-bottom: 60px; max-width: 600px;">
+                <h4 class="text-gradient" style="font-weight: 700; margin-bottom: 16px;">EXPERTISE</h4>
+                <h2 style="font-size: 3rem; margin-bottom: 20px;">What I Engineer</h2>
+                <p class="lead" style="font-size: 1.1rem; margin-bottom: 0;">Combining deep network knowledge with
+                    pixel-perfect application development.</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="glass-card">
+                    <div class="service-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                    <h3>App Development</h3>
+                    <p style="color: var(--text-muted); margin-top: 16px;">High-performance cross-platform applications
+                        using Flutter for Android, iOS, and Web with pixel-perfect UI.</p>
+                </div>
+
+                <div class="glass-card">
+                    <div class="service-icon"><i class="fa-solid fa-network-wired"></i></div>
+                    <h3>Network Engineering</h3>
+                    <p style="color: var(--text-muted); margin-top: 16px;">CISCO certified infrastructure planning,
+                        routing, switching, and comprehensive IT support.</p>
+                </div>
+
+                <div class="glass-card">
+                    <div class="service-icon"><i class="fa-brands fa-windows"></i></div>
+                    <h3>Windows Utilities</h3>
+                    <p style="color: var(--text-muted); margin-top: 16px;">Specialized software to optimize OS
+                        performance, manage cloud locking, and enhance system speed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio section-padding reveal" id="portfolio">
+        <div class="container">
+            <div style="margin-bottom: 60px; text-align: center;">
+                <h4 class="text-gradient" style="font-weight: 700; margin-bottom: 16px;">PORTFOLIO</h4>
+                <h2 style="font-size: 3rem; margin-bottom: 20px;">Featured Projects</h2>
+            </div>
+
+            <div class="grid-3">
+                <!-- Strada -->
+                <div class="portfolio-item">
+                    <div class="portfolio-thumb">
+                        <img src="assets/images/project-strada.png" alt="Strada Logo" loading="lazy">
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-tag">Windows Security</span>
+                        <h3 class="mb-2">Strada</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 24px;">Cloud breaker
+                            software for Windows OS designated for unlocking Apple iPhones.</p>
+                        <a href="projects.html#strada" style="font-weight: 600; color: var(--text-main);">View Case
+                            Study &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Bluring -->
+                <div class="portfolio-item">
+                    <div class="portfolio-thumb">
+                        <img src="assets/images/project-bluring.png" alt="Bluring Logo" loading="lazy">
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-tag">System Utility</span>
+                        <h3 class="mb-2">Bluring-It Lite</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 24px;">Windows OS
+                            optimization suite to increase speed and manage background processes.</p>
+                        <a href="projects.html#bluring" style="font-weight: 600; color: var(--text-main);">View Case
+                            Study &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Zender -->
+                <div class="portfolio-item">
+                    <div class="portfolio-thumb">
+                        <img src="assets/images/project-zender.png" alt="Zender Logo" loading="lazy">
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-tag">Mobile App</span>
+                        <h3 class="mb-2">Zender</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 24px;">Comprehensive
+                            Rental Manager app for Android. Managing tenants and rent collection.</p>
+                        <a href="projects.html#zender" style="font-weight: 600; color: var(--text-main);">View Case
+                            Study &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 60px;">
+                <a href="projects.html" class="btn btn-outline">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding reveal" id="contact" style="background: var(--bg-surface);">
+        <div class="container">
+            <div class="contact-grid">
+                <div>
+                    <h4 class="text-gradient" style="font-weight: 700; margin-bottom: 16px;">CONTACT</h4>
+                    <h2 style="font-size: 3rem; margin-bottom: 24px;">Let's Work Together</h2>
+                    <p class="lead">I'm currently available for freelance work and open to full-time opportunities.</p>
+
+                    <div style="display: flex; gap: 20px; align-items: center; margin-bottom: 20px;">
+                        <i class="fa-solid fa-envelope" style="color: var(--brand-primary); font-size: 1.5rem;"></i>
+                        <div>
+                            <h5 style="margin-bottom: 4px;">Email</h5>
+                            <p style="color: var(--text-muted);">abdul.ahad@example.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <form>
+                        <div class="form-group">
+                            <label style="display:block; margin-bottom: 8px; font-weight: 500;">Name</label>
+                            <input type="text" class="form-input" placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label style="display:block; margin-bottom: 8px; font-weight: 500;">Email</label>
+                            <input type="email" class="form-input" placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label style="display:block; margin-bottom: 8px; font-weight: 500;">Message</label>
+                            <textarea class="form-input" rows="4"
+                                placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div
+                style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+                <a href="#" class="logo">Abdul Ahad</a>
+                <div style="display: flex; gap: 24px;">
+                    <a href="#" style="font-size: 1.2rem;"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" style="font-size: 1.2rem;"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" style="font-size: 1.2rem;"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px; font-size: 0.9rem;">
+                <p>&copy; 2025 Abdul Ahad. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
